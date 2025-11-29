@@ -1,0 +1,16 @@
+ALRS Output
+Timestamp: Sat Nov 29 16:39:48 2025
+Variables: P Q R 
+Expression: P&Q>R
+-----------------------------------------
+P Q R | Result
+-----------------------------------------
+F F F | T
+F F T | T
+F T F | T
+F T T | T
+T F F | T
+T F T | T
+T T F | F
+T T T | T
+-----------------------------------------
